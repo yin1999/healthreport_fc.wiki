@@ -14,4 +14,4 @@
 下载 [latest release](https://github.com/yin1999/healthreport_fc/releases/latest)，并按对应平台进行配置：
 
 - [阿里云函数计算配置](./阿里云函数计算配置（研究生）)
-- [腾讯云云函数配置](./腾讯云云函数配置/5bab334cfc7d84c60cbd28379392123eb3b36ea9)
+- [腾讯云云函数配置](./腾讯云云函数配置/b5b6d040b5b54b902e4d3fddceb71589541ef5de)
